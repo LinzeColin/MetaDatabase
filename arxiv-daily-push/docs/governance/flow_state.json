@@ -7,7 +7,7 @@
       "state": "blocked_by_input"
     },
     "BL-ADP-DAILY.scan": {
-      "at": "2026-12-19T09:04:57.410159+08:00",
+      "at": "2026-12-20T08:35:21.314300+08:00",
       "note": "看门狗有不变量被破坏(非静默归零):FAIL  route / returned HTTP 503",
       "state": "degraded"
     }
